@@ -24,7 +24,7 @@ Shop profiles, spots and spot photos are public in the app. Requests and message
 
 ## Who we share it with
 
-Supabase stores our data and runs our sign-in. RevenueCat tells us whether a subscription is active and gives us subscription reports. Apple processes subscription payments. They handle data to provide those services. We may also share information when the law requires it.
+Supabase stores our data and runs our sign-in. Apple processes subscription payments and tells us whether a subscription is active. They handle data to provide those services. We may also share information when the law requires it.
 
 We don’t sell your data, show third-party ads or track you across other apps and websites.
 
