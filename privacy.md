@@ -8,7 +8,7 @@ Tillside is run by Rakesh Rajbali. “We” in this policy means Rakesh Rajbali.
 
 ## What we collect
 
-Your email address and password, which are used to sign you in. Passwords are stored only in hashed form.
+Your email address, which Apple shares with us when you sign in with Apple. You can choose to hide your real address.
 
 What you add to the app: your shop’s name, category, neighborhood, city, ZIP code and description, your spots and their photos, your rental requests and your messages.
 
